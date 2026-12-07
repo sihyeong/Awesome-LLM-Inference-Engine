@@ -102,6 +102,7 @@ We classify LLM inference engines along the following dimensions:
 
 ## 💼 Commercial Inference Engines
 
+- 🌐 [CloudGPU](https://cloudgpu.app/rent-gpu-for-llm-inference?utm_source=github&utm_medium=github&utm_campaign=v4) - On-demand GPU rental (per-minute billing) and an OpenAI-compatible model API on one balance, plus a [GPU VRAM Calculator](https://cloudgpu.app/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4) for 100 models.
 - 🌐 [Fireworks AI](https://fireworks.ai/)
 - 🌐 [Friendli Inference](https://friendli.ai/)
 - 🌐 [GroqCloud](https://groq.com/groqcloud/)
