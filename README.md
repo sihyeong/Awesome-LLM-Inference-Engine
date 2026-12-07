@@ -87,7 +87,7 @@ We classify LLM inference engines along the following dimensions:
 - [Strata](https://github.com/Niko1221/Strata) - Qwen3.8-Flash-Next on consumer hardware: one-click install for Windows and Linux, OpenAI/Anthropic API on localhost, optional image input
 - [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) 🌐 [Webpage](https://docs.nvidia.com/tensorrt-llm/index.html)
 - [TGI (Text Generation Inference)](https://github.com/huggingface/text-generation-inference) 🌐 [Webpage](https://huggingface.co/docs/text-generation-inference/index)
-- [Torch](https://github.com/skipauthenticate/torch) - CUDA inference engine for the NVIDIA Jetson AGX Orin 64 GB, for Qwen4-35B-A3B and Qwen3.8-Flash-Next: kernels tuned for the one board, the full 262K context with the models' sparse attention, exact speculative decoding with the model's own draft layer, and an OpenAI-compatible server with tool calls and image input.
+- [Torch](https://github.com/skipauthenticate/torch) - CUDA inference engine for the NVIDIA Jetson AGX Orin 64 GB, for Qwen4-35B-A3B and Qwen3.8-Flash-Next: kernels tuned for the one board, up to 262K tokens of context with the models' sparse attention, exact speculative decoding with the model's own draft layer, and an OpenAI-compatible server with tool calls and image input.
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - Custom inference engine for running Gemma 4 26B-A4B on Apple Silicon Macs, even 8 GB ones. Written in Swift and Metal, it streams expert weights from SSD and includes a local OpenAI-compatible server, CLI and native Mac app.
 - [Unsloth](https://github.com/unslothai/unsloth) 🌐 [Webpage](https://unsloth.ai/)
 - [vAttention](https://github.com/microsoft/vattention) 📄 [Paper](https://arxiv.org/abs/2405.04437)
