@@ -108,6 +108,7 @@ We classify LLM inference engines along the following dimensions:
 - 🌐 [Friendli Inference](https://friendli.ai/)
 - 🌐 [GroqCloud](https://groq.com/groqcloud/)
 - 🌐 [Together Inference](https://www.together.ai/)
+- 🌐 [YPipe](https://ypipe.com/) - Local-first neuro-symbolic AI platform and MCP client by iunera for running compact on-premise models (`800M–32B` via Ollama, llama.cpp, vLLM) with deterministic multi-step MCP tool chaining (`ypipe Manifold Engine`) and scoped RAG (`KnowledgePipe Context`). Free Community Edition + Enterprise.
 
 ## 📋 Overview of LLM Inference Engines
 The following table compares 26 open-source and commercial LLM inference engines along multiple dimensions including organization, release status, GitHub trends, documentation maturity, model support, and community presence.
