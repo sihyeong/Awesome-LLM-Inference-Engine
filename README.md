@@ -237,6 +237,7 @@ We classify LLM inference optimization techniques into several major categories 
 | Prefix Caching | Reuses common prefix computations     | [Liu et al. (2024)](https://arxiv.org/abs/2403.05821), [Pan et al. (2024)](https://arxiv.org/abs/2411.19379) |
 | KV Caching     | Stores KV pairs for reuse in decoding | [Pope et al. (2023)](https://proceedings.mlsys.org/paper_files/paper/2023/hash/c4be71ab8d24cdfb45e3d06dbfca2780-Abstract-mlsys2023.html)                   |
 | Hierarchical / host-memory KV cache | Keeps evicted KV pages in host DRAM for later reuse | [Ali et al. (2026)](https://doi.org/10.5281/zenodo.24457433) |
+| Cache-aware request routing | Picks an engine replica per request from its prefix-cache state and load | [Srivatsa et al. (2024)](https://arxiv.org/abs/2407.00023), [Ali et al. (2026)](https://doi.org/10.5281/zenodo.24712130) |
 
 ## 🔍 Attention Optimization
 
