@@ -60,14 +60,14 @@ We classify LLM inference engines along the following dimensions:
 - [Espetero](https://github.com/JarJarFran/espetero) - LLM inference server for Apple silicon written from scratch in C++20 and Metal (no Python, not built on MLX or llama.cpp): loads MLX and GGUF models, serves OpenAI, Anthropic and Ollama APIs, runs every step as one GPU pass for all requests in flight over a paged, prefix-shared KV cache, with MTP speculative decoding, JSON Schema grammars and MoE experts read from the SSD
 - [Higgs](https://github.com/panbanda/higgs)
 - [Kapitsa](https://github.com/nace-ai/kapitsa) - Native C++ LLM inference engine for Apple silicon on hand-written Metal kernels plus the Neural Engine (no MLX or llama.cpp runtime); serves OpenAI- and Anthropic-compatible APIs and decodes with KFlash, speculative decoding that verifies a best-first tree of a draft model's candidates with output the same as plain decoding
-- [LightLLM](https://github.com/ModelTC/lightllm) 🌐 [Webpage](https://www.light-ai.top/lightllm-blog/blog/)
+- [LightLLM](https://github.com/ModelTC/lightllm) 🌐 [Webpage](https://light-ai.top/lightllm-blog/)
 - [LitGPT](https://github.com/Lightning-AI/litgpt) 🌐 [Webpage](https://lightning.ai/)
 - [LMDeploy](https://github.com/InternLM/lmdeploy) 🌐 [Webpage](https://lmdeploy.readthedocs.io/en/latest/)
 - [llama2.c](https://github.com/karpathy/llama2.c)
 - [llama.cpp](https://github.com/ggml-org/llama.cpp)
 - [llmash](https://github.com/omgitsbase/llmash) - Ollama-compatible server on a llama.cpp fork tuned for speculative decoding on NVIDIA GPUs: each draft round (verify, accept, MTP draft steps) runs as one CUDA graph, and the MTP head drafts through a 4-bit copy of the LM head's most frequent rows.
 - [Mantiq](https://github.com/dahanco/mantiq) - Standalone local C++/CUDA inference engine for large MoE GGUF models, with VRAM/RAM/NVMe expert tiering, per-machine calibration, OpenAI- and Anthropic-compatible APIs and a browser dashboard.
-- [MAX](https://github.com/modular/modular) 🌐 [Webpage](https://www.modular.com/max/solutions/ai-inference)
+- [MAX](https://github.com/modular/modular) 🌐 [Webpage](https://max.modular.com/)
 - [MLC LLM](https://github.com/mlc-ai/mlc-llm) 🌐 [Webpage](https://llm.mlc.ai/)
 - [NanoFlow](https://github.com/efeslab/Nanoflow) 📄 [Paper](https://arxiv.org/abs/2408.12757)
 - [NeuroBrix](https://github.com/NeuroBrix/neurobrix) 🌐 [Webpage](https://neurobrix.org/) - One engine and one container format for language, speech, image and video models; a PyTorch engine and a Triton engine with kernels certified per GPU class, no PyTorch required.
@@ -248,7 +248,7 @@ We classify LLM inference optimization techniques into several major categories 
 | Technique        | Description                                         | References                                  |
 | ------------------ | ----------------------------------------------------- | --------------------------------------------- |
 | PagedAttention   | Partitions KV cache into memory-efficient pages     | [Kwon et al. (2023)](https://dl.acm.org/doi/abs/10.1145/3600006.3613165)                         |
-| TokenAttention   | Selects tokens dynamically for attention            | [LightLLM](https://lightllm-en.readthedocs.io/en/latest/dev/token_attention.html#tokenattention)                          |
+| TokenAttention   | Selects tokens dynamically for attention            | [LightLLM](https://lightllm-en.readthedocs.io/en/latest/framework/token_attention.html)                          |
 | ChunkedAttention | Divides attention into chunks for better scheduling | [Ye et al. (2024)](https://arxiv.org/abs/2402.15220)                            |
 | FlashAttention   | High-speed kernel for attention                     | [Dao et al. (2022)](https://proceedings.neurips.cc/paper_files/paper/2022/hash/67d57c32e20fd0a7a302cb81d36e40d5-Abstract-Conference.html),[Dao et al. (2023)](https://arxiv.org/abs/2307.08691), [Shah et al. (2024)](https://proceedings.neurips.cc/paper_files/paper/2024/hash/7ede97c3e082c6df10a8d6103a2eebd2-Abstract-Conference.html) |
 | RadixAttention   | Merges tokens to reuse KV cache                     | [Zheng et al. (2024)](https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html)                         |
@@ -323,7 +323,7 @@ We classify LLM inference optimization techniques into several major categories 
 - **AMD Instinct**: [Instinct MI200](https://www.amd.com/en/products/accelerators/instinct/mi200.html), [Instinct MI300X](https://www.amd.com/en/products/accelerators/instinct/mi300/mi300x.html), etc.
 - **Intel Gaudi**: [Intel Gaudi 2](https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi2.html), Intel [Gaudi 3](https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html)
 - **Huawei Ascend**: [Ascend series](https://e.huawei.com/ph/products/computing/ascend)
-- **AWS Inferentia**: [Inferentia](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/general/arch/neuron-hardware/inferentia.html), [Inferentia 2](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/general/arch/neuron-hardware/inferentia2.html)
+- **AWS Inferentia**: [Inferentia](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/archive/arch/neuron-hardware/inferentia.html), [Inferentia 2](https://awsdocs-neuron.readthedocs-hosted.com/en/latest/general/arch/neuron-hardware/inferentia2.html)
 - **Mobile/Edge**: [NVIDIA Jetson](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/), [Qualcomm Snapdragon](https://www.qualcomm.com/snapdragon/overview), etc.
 - **ETC**: [Moore Threads MTT](https://en.mthreads.com/), [Tecorigin SDAA](http://www.tecorigin.com/), [Groq LPU](https://groq.com/the-groq-lpu-explained/)
 
