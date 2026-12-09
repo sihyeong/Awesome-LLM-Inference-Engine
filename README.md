@@ -107,6 +107,7 @@ We classify LLM inference engines along the following dimensions:
 - 🌐 [Fireworks AI](https://fireworks.ai/)
 - 🌐 [Friendli Inference](https://friendli.ai/)
 - 🌐 [GroqCloud](https://groq.com/groqcloud/)
+- 🌐 [Hemmingway Cloud](https://cloud.hemmingway.io/) - OpenAI-compatible inference API serving `qwen4-35b` and prose models (`hemmingway-1.5`, `hemmingway-1`, `hemmingway-script`) with 1M context, 1,500 tok/s output, and prefix caching (`$0.30/M` input, `$0.06/M` cached, `$1.00/M` output; `$0.50` starter credit).
 - 🌐 [Together Inference](https://www.together.ai/)
 - 🌐 [YPipe](https://ypipe.com/) - Local-first neuro-symbolic AI platform and MCP client by iunera for running compact on-premise models (`800M–32B` via Ollama, llama.cpp, vLLM) with deterministic multi-step MCP tool chaining (`ypipe Manifold Engine`) and scoped RAG (`KnowledgePipe Context`). Free Community Edition + Enterprise.
 
