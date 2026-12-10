@@ -56,7 +56,7 @@ We classify LLM inference engines along the following dimensions:
 - [deepseek-v4-flash-0731-in-c](https://github.com/shyringo/deepseek-v4-flash-0731-in-c)
 - [DeepSpeed-FastGen](https://github.com/deepspeedai/DeepSpeed/tree/master/blogs/deepspeed-fastgen) 🌐 [Webpage](https://www.deepspeed.ai/) 📄 [Paper](https://arxiv.org/abs/2401.08671)
 - [DistServe](https://github.com/LLMServe/DistServe) 📄 [Paper](https://arxiv.org/abs/2401.09670)
-- [EIE - Elyne Inference Engine](https://github.com/deharoalexandre-cyber/EIE)
+- [EIE - Elyne Inference Engine](https://github.com/ELYNE-CORP/EIE)
 - [Espetero](https://github.com/JarJarFran/espetero) - LLM inference server for Apple silicon written from scratch in C++20 and Metal (no Python, not built on MLX or llama.cpp): loads MLX and GGUF models, serves OpenAI, Anthropic and Ollama APIs, runs every step as one GPU pass for all requests in flight over a paged, prefix-shared KV cache, with MTP speculative decoding, JSON Schema grammars and MoE experts read from the SSD
 - [Higgs](https://github.com/panbanda/higgs)
 - [Kapitsa](https://github.com/nace-ai/kapitsa) - Native C++ LLM inference engine for Apple silicon on hand-written Metal kernels plus the Neural Engine (no MLX or llama.cpp runtime); serves OpenAI- and Anthropic-compatible APIs and decodes with KFlash, speculative decoding that verifies a best-first tree of a draft model's candidates with output the same as plain decoding
