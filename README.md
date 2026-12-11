@@ -84,6 +84,7 @@ We classify LLM inference engines along the following dimensions:
 - [roton](https://github.com/chainhelen/roton) - Experimental GGUF inference engine for Apple Silicon, written in Rust and Metal with no external Rust crates; packed quantized GEMV, optional Metal 4 / MPP chunked prefill, and a CLI, chat interface and local text-only HTTP/SSE server. MIT.
 - [Sarathi-Serve](https://github.com/microsoft/sarathi-serve) 📄 [Paper](https://arxiv.org/abs/2403.02310)
 - [SGLang](https://github.com/sgl-project/sglang) 🌐 [Webpage](https://docs.sglang.ai/) 📄 [Paper](https://arxiv.org/abs/2312.07104)
+  - [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) - Apache-2.0 CUDA fork with DFlash2 GDN state replay and optional tree verification. [Jetson Thor benchmark](https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md) and output-agreement results for Qwen3.8-27B NVFP4.
 - [Strata](https://github.com/Niko1221/Strata) - Qwen3.8-Flash-Next on consumer hardware: one-click install for Windows and Linux, OpenAI/Anthropic API on localhost, optional image input
 - [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) 🌐 [Webpage](https://docs.nvidia.com/tensorrt-llm/index.html)
 - [TGI (Text Generation Inference)](https://github.com/huggingface/text-generation-inference) 🌐 [Webpage](https://huggingface.co/docs/text-generation-inference/index)
