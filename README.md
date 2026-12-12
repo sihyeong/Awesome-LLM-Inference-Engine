@@ -105,6 +105,7 @@ We classify LLM inference engines along the following dimensions:
 
 ## 💼 Commercial Inference Engines
 
+- 🌐 [Atlara](https://atlara.ai/) - Local-first, OpenAI-compatible inference API (`https://api.atlara.ai/v1`): the Atlara desktop app runs open models on your own machine, and the same key serves open models (DeepSeek, GLM, Qwen) and Claude, GPT and Gemini in the cloud ([docs](https://cloud.atlara.ai/docs)).
 - 🌐 [CloudGPU](https://cloudgpu.app/rent-gpu-for-llm-inference?utm_source=github&utm_medium=github&utm_campaign=v4) - On-demand GPU rental (per-minute billing) and an OpenAI-compatible model API on one balance, plus a [GPU VRAM Calculator](https://cloudgpu.app/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4) for 100 models.
 - 🌐 [Fireworks AI](https://fireworks.ai/)
 - 🌐 [Friendli Inference](https://friendli.ai/)
