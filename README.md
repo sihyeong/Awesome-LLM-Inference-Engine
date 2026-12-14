@@ -101,6 +101,7 @@ We classify LLM inference engines along the following dimensions:
 
 - [Ferro Labs AI Gateway](https://github.com/ferro-labs/ai-gateway)
 - [KV Cache Store](https://kvcachestore.com/) - Hosted KV-cache artifact registry and open-source Rust CLI for precomputing, quantizing, verifying, and sharing attention-state artifacts across self-hosted LLM inference. ([CLI source](https://github.com/kvcachestore/kvcdn))
+- [LLM Serving Bench](https://github.com/chaizedong73-arch/llm-serving-bench) - Reproducible CPU-only LLM serving benchmark with a fixed host-RAM Paged KV block pool, iteration-level continuous batching, two handwritten operators aligned against PyTorch (28/28 PASS), FastAPI SSE streaming with 3-gate 429 admission control, `Qwen2.5-0.5B` vs `TinyLlama-1.1B` scaling, and 3-way HF/ONNX Runtime/llama.cpp comparison.
 - [Narwhal](https://github.com/athrael-soju/Narwhal) 🌐 [Webpage](https://athrael-soju.github.io/Narwhal/) - Disaggregated prefill/decode serving over vLLM engines. A role controller moves engines between prefill and decode as demand changes, with weights kept loaded and KV transferred over NIXL. Scheduling derives from [Arrow](https://arxiv.org/abs/2505.11916). Apache-2.0.
 
 ## 💼 Commercial Inference Engines
