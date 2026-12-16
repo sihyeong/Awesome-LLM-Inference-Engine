@@ -65,6 +65,7 @@ We classify LLM inference engines along the following dimensions:
 - [LMDeploy](https://github.com/InternLM/lmdeploy) 🌐 [Webpage](https://lmdeploy.readthedocs.io/en/latest/)
 - [llama2.c](https://github.com/karpathy/llama2.c)
 - [llama.cpp](https://github.com/ggml-org/llama.cpp)
+  - [SR-HPM](https://github.com/Javitax47/sr-hpm) 📄 [Paper](https://github.com/Javitax47/sr-hpm/blob/main/paper/srhpm.pdf) - MIT-licensed, training-free add-on patches for llama.cpp for models larger than the GPU: speculative drafts verified on the CPU with small-batch (2-8 token) kernels for dense models, lossless 4-bit table kernels for IQ3 experts and one decode per chat turn for MoE/hybrid models with experts in RAM.
 - [llmash](https://github.com/omgitsbase/llmash) - Ollama-compatible server on a llama.cpp fork tuned for speculative decoding on NVIDIA GPUs: each draft round (verify, accept, MTP draft steps) runs as one CUDA graph, and the MTP head drafts through a 4-bit copy of the LM head's most frequent rows.
 - [Mantiq](https://github.com/dahanco/mantiq) - Standalone local C++/CUDA inference engine for large MoE GGUF models, with VRAM/RAM/NVMe expert tiering, per-machine calibration, OpenAI- and Anthropic-compatible APIs and a browser dashboard.
 - [MAX](https://github.com/modular/modular) 🌐 [Webpage](https://max.modular.com/)
