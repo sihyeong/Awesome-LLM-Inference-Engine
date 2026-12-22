@@ -104,6 +104,7 @@ We classify LLM inference engines along the following dimensions:
 ## 🧭 Open Source LLM Gateways and Serving Systems
 
 - [AI Runtime Platform](https://github.com/justrunme/ai-runtime-platform) 🌐 [Guide](https://justrunme.com/guides/llm-gateway-vs-mcp-gateway/) - OpenAI-compatible AI execution plane on Kubernetes combining vLLM model serving, KEDA queue-depth autoscaling, MCP tool policies, and OpenTelemetry instrumentation. MIT.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
 - [Ferro Labs AI Gateway](https://github.com/ferro-labs/ai-gateway)
 - [GPUVortex](https://github.com/gpuvortex/gpuvortex) 🌐 [Webpage](https://gpuvortex.ai/) - Kubernetes-native Go control plane and Signal UI for distributed NVIDIA Dynamo (`DynamoGraphDeployment`) inference across vLLM, SGLang, and TensorRT-LLM (supports aggregated, KV-aware routing, and NIXL prefill/decode disaggregation in a single `< 50 MB` static binary). Apache-2.0.
 - [KV Cache Store](https://kvcachestore.com/) - Hosted KV-cache artifact registry and open-source Rust CLI for precomputing, quantizing, verifying, and sharing attention-state artifacts across self-hosted LLM inference. ([CLI source](https://github.com/kvcachestore/kvcdn))
