@@ -56,6 +56,7 @@ We classify LLM inference engines along the following dimensions:
 - [deepseek-v4-flash-0731-in-c](https://github.com/shyringo/deepseek-v4-flash-0731-in-c)
 - [DeepSpeed-FastGen](https://github.com/deepspeedai/DeepSpeed/tree/master/blogs/deepspeed-fastgen) 🌐 [Webpage](https://www.deepspeed.ai/) 📄 [Paper](https://arxiv.org/abs/2401.08671)
 - [DistServe](https://github.com/LLMServe/DistServe) 📄 [Paper](https://arxiv.org/abs/2401.09670)
+- [drama-3-tr](https://github.com/kasparovabi/drama-3-tr) - Inference engine for running Fish Audio Drama 3, a 35B MoE text-to-speech model, in Turkish on one 16 GB GPU: the full model reads the prompt, a distilled speaker that keeps 32 of the 256 experts per layer generates the audio, experts are read from the NVMe drive with the most used ones in pinned RAM, and the per-frame step runs as a compiled CUDA graph.
 - [EIE - Elyne Inference Engine](https://github.com/ELYNE-CORP/EIE)
 - [Espetero](https://github.com/JarJarFran/espetero) - LLM inference server for Apple silicon written from scratch in C++20 and Metal (no Python, not built on MLX or llama.cpp): loads MLX and GGUF models, serves OpenAI, Anthropic and Ollama APIs, runs every step as one GPU pass for all requests in flight over a paged, prefix-shared KV cache, with MTP speculative decoding, JSON Schema grammars and MoE experts read from the SSD
 - [Higgs](https://github.com/panbanda/higgs)
