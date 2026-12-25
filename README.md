@@ -125,6 +125,7 @@ We classify LLM inference engines along the following dimensions:
 - 🌐 [Hemmingway Cloud](https://cloud.hemmingway.io/) - OpenAI-compatible inference API serving `qwen4-35b` and prose models (`hemmingway-1.5`, `hemmingway-1`, `hemmingway-script`) with 1M context, 1,500 tok/s output, and prefix caching (`$0.30/M` input, `$0.06/M` cached, `$1.00/M` output; `$0.50` starter credit).
 - 🌐 [Hopscotch](https://hopscotchlabs.ai/) - OpenAI-compatible LLM router (`https://api.hopscotchlabs.ai/v1`): one API key for 500+ hosted models, with model ids pinned to the serving provider (`z-ai/glm-5.3`, `anthropic/claude-sonnet-5-5`) ([docs](https://docs.hopscotchlabs.ai/integrations/overview)).
 - 🌐 [Together Inference](https://www.together.ai/)
+- 🌐 [TrustedRouter](https://trustedrouter.com/?utm_source=awesome-llm-inference-engine) - Hosted OpenAI-compatible LLM router (`https://api.trustedrouter.com/v1`): one API key for models from Anthropic, OpenAI, Google, DeepSeek, Qwen and others, with provider fallback and gateways that run in attested confidential-computing enclaves ([docs](https://trustedrouter.com/docs?utm_source=awesome-llm-inference-engine)).
 - 🌐 [YPipe](https://ypipe.com/) - Local-first neuro-symbolic AI platform and MCP client by iunera for running compact on-premise models (`800M–32B` via Ollama, llama.cpp, vLLM) with deterministic multi-step MCP tool chaining (`ypipe Manifold Engine`) and scoped RAG (`KnowledgePipe Context`). Free Community Edition + Enterprise.
 
 ## 📋 Overview of LLM Inference Engines
