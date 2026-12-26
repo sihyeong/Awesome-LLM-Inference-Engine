@@ -282,6 +282,7 @@ We classify LLM inference optimization techniques into several major categories 
 | Medusa    | Tree-based multi-head decoding                 | [Cai et al. (2024)](https://arxiv.org/abs/2401.10774)             |
 | ReDrafter | Regenerates output based on long-range context | [Cheng et al. (2024)](https://arxiv.org/abs/2403.09919)            |
 | MineDraft | Batch parallel speculative decoding overlapping drafting and verification (vLLM plugin) | [Tang et al. (2026)](https://arxiv.org/abs/2603.18016) |
+| Spancast  | Single 98.6M token-only non-Transformer speculative drafter zero-shot across 17 LLMs / 15 families (zero-patch vLLM & SGLang plugin) | [Su & Huang (2026)](https://arxiv.org/abs/2612.05048), [Code](https://github.com/Hoyant-Su/Spancast), [PyPI](https://pypi.org/project/spancast-serving/) |
 
 
 - [SuperCompress](https://github.com/arjunkshah/supercompress) - Learned prompt compression that reduces inference tokens by ~65%. ~5K-parameter CPU policy (~60ms latency) with 100% oracle recall. Pre-processes prompts before inference.
